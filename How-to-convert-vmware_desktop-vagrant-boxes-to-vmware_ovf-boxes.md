@@ -1,4 +1,4 @@
-The following steps can be performed to converts the bentos/centos-7.3 vmware_desktop box file to a vmware_ovf box that can be used to deploy using the vagrant_vcenter of vagrant_vcloud providers. You will need to have ovftool installed since it is handling the conversion of the virtual machine from .vmx to .ovf:
+The following steps can be performed to convert the bentos/centos-7.3 vmware_desktop box file to a vmware_ovf box that can be used to deploy using the vagrant_vcenter of vagrant_vcloud providers. You will need to have ovftool installed since it is handling the conversion of the virtual machine from .vmx to .ovf:
 
 ```
 vagrant box add bento/centos-7.3
